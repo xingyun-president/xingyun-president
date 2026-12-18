@@ -72,6 +72,47 @@ Happy birthday chongyun, i really love youu.. so muchh!! I feel like a proud fat
  <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/e43de59b-bb91-47f8-a22b-f5964977a021" />
 HAPPY BIRTHDAY XINGQIUU!! oh my god youre so pretty i cant even lie.. like omfg please i really want you to know that i love you in every way possible.. not in a yume ship way but like genuinely i see xingiu and chongyun as my sons and i cannot be anymore happier to see xingqiu being 3 days before my birthday.. like genuinely its like its a christmas gift for me <33 i love them so much, please have a drawing of you MWAA><
 <div>
+<div> <th>
+<details><summary> $\color{#b6e0fc}{\text{Headcanons
+  }}$ </summary>  
+</div> 
+` Night owl `
+
+-# ಄  Reads mostly at night and locks his door, just to open his window so that chongyun can sneak in anytime. 
+-# ಄ Practices other martial art silently in his room(got caught by his brother 5 times.) 
+-# ಄  He stays up the whole night finishing work related stuff because he didnt do it in the morning(he didnt want to, now he stayed up the whole night.) 
+-# ಄  He drinks coffee, like a lot..  But he likes to drink tea in the morning instead.
+-# ಄  He has his little place where he would stay at night to look at the moon or just rest there. The casual sleeping on top of a roof.
+
+` Friendship `
+
+-# ಄  He loves to go to chongyuns place in weekends and spends his time with his friends; especially when he does not have any work to do at home.
+-# ಄  Loves to write stories / diaries in a secret book that he puts under his bed to stop other people to sneak into what he thinks everyday. 
+-# ಄  Prefers to be alone, but doesn't care whenever chongyun is there in his solitude moments. 
+-# ಄  Whenever there are fireworks, he sneaks out to watch it with his friends.
+-# ಄  Takes morning walks.
+-# ಄ Only chongyun knows that he is zhenyu out of the main 4.
+-# ಄  Was the tallest when they were children.
+
+` Duties `
+
+-# ಄  He wanders off, going to so called "business trips" unnanounced to his butlers and family to run away from other business work.
+-# ಄  He Helps out his parents a lot, especially when selling manuscripts.  He hates it sometimes. 
+-# ಄  Has a huge perfect son persona around liyue. 
+
+` Personal `
+
+-# ಄  He has stufftoys in his bed, hides it whenever guests are around. 
+-# ಄  Has great memory
+-# ಄  Sweet tooth
+-# ಄  Loves pets, but isn't allowed to have plenty of them.
+-# ಄  He's such a nick nack for books. He reads every genre but his favorite is romance / action.
+-# ಄  He's a delusional author
+-# ಄  Very emotional... Indoors.
+<div> </div>
+
+
+
 
 
 
