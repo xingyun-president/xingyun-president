@@ -47,6 +47,8 @@ I really am so obsessed with the two of them, I can't go a day without yapping a
 <div>Where rushing water meets the glacier’s sigh
 <div> 
   <div> Honestly it isnt that pretty, but iawdhkajdhkawd i love them ok...</div>
+  <div> Honestly though, i do not see xingqiu as a twink; not in the most fanon way i do not see him as one. He tends to be more sensitive but that doesnt mean he is those people who will just cry once he hears something wrong. Hes strong and brave and he has a character of his own. He is not emotionless, and we all know that after the his 2026 birthday picture. That literally showed his vulnerable side, to his letter alone, his way of delivering it as him being a true hero is quite upsetting. You can see the tiredness of his eyes but he still proceeded to work hard even so. I love that about him, hes strong witted and mentally strong as well. I hope i get to see that side of him soon. I'm very excited for new years lantern rite, knowing ill be seeing chongyun and xingqiu/... but if i don't you know just how sad i'll be.</div>
+  <div></div>
  <div>  I suck at sharing my opinions... Just know if you ever see me, please say hi, tell me im awesome and gift me xingyun hehe..? sign my ata or straw ilysm!
    <div> <p align="center"> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/01a1ff50-d4fc-4384-9ab9-d2efb7596b3c" /><div>
       </p>
