@@ -28,25 +28,27 @@
         I hate speaking it here, but it IS a rant anyway, right? I.. Just never really had a friend who would chase after where i am, over 100 friends, most of them already has a friend of thier own, and im left here trying to look for someone that actually cares where i go or so. I... I look at xingyun, i take it in me, envy grows the more i look at those two online- noticing just how devastating my life actually is. I know its like that, i really do, but just the thought that i couldve had a better life like how they have it makes me cry. My heart hurts, I really loathe my own life. I hate it so much i wish... i.. i dont know what to wish for. Its all mixed, i dont know what i want. Xingyun makes me cry. Envy, out of love, out of embarrassment... I don't know. here i am, sitting alone.. im waiting for that someone to finally chase after me no matter where i go, even if that place has some person they hate... but i know, i would never be that the person, instead im the one running for them.. If only my life was just like chongyuns and xingqius, then my life wouldve been better.(imsorryimsorry,ihatethissideofme,ijustthoughtofaddingitherebecauseigenuinelydocryoutforthem) 
 I really am so obsessed with the two of them, I can't go a day without yapping about them the more i see content, this 7.1 I've heard xingqiu saying something about him and chongyun being partners instead and calling themselves as "The two heroes of xingyun." See how gay that sounds like? Honestly i don't get why genshin or hoyoverse won't let them be canon, like omd it's already so obvious not gonna lie, all we need is a confirmation because there is no way you made xingqiu just to be chongyuns friend when i noticed and heard that xingqiu is more feminine to show off yin to chongyuns yang(Although i may not ve that sure if so) Xingqiu has phoenix prints on his clothes and as well as him being the opposite colors to chongyun + Being more feminine since yin(in chinese culture) Is shown as a female phoenix, while for yang, its a male dragon— And doesn't that seem familiar? Chongyun already has his Yang energy so There is no way that xingqiu isn't chongyuns yin. I really love them so much, i just wanna pinc their cheeks and kiss them on the head plenty of times. theyre my babies and will always be, i can't find myself hating on these two, genuinely. I will always love and live for them if that means i can see them everyday. Everytime i download genshin, i always think of xingyun, downloading it to see these two characters. Honestly, i cant imagine myself to main someone else without chongyun or xingqiu there. They hold a special place in my heart. they are very dear to me. I love them mwamwamwmaaa WJHFSKIFKSJD GOSH i can't.. Xingqiu and chongyun is so rpetty i can't even lie just how happy i am to ever lay my eyes upon them. OH MY GODD THE NEW XINGQIU LETTER BROKE MY HEART INTO TWO.. WDYM YOULL BECOME A TRUE HERO.. WAAAAHHHHHHH HES SO PRECIOUS OH MY GOD.. IM GONNA MISS THEM SO MUCHB:(( once genshin is finished im gonna cry in my sleep because soon theyll be gone and ill no more get anythign new in genshin about them ever again..whcih im so heartbroken like genuinely.. gosh happy birthday xingqiu, plaesee i love you so much :(( AHWKDJHAJHDKJGSKABD XINGQIUUU IM SO SADD I LOVE YOU THIS IS WHY YOURE MY FAVORITE AND MY KIN. I love xingyun so much, if i was to ever mention xingyun in journalism, i will yap nonstop , blabbering my mouth however i wish with no remorse. I will be on my knees, microphone on my phone talking about just how pure xingyun is for me. Don't even get me started of just their personality wise from each character, I can't live without them, they feel like the blood donor if i ever was anemic, The glasses i need if i feel like my eyesights are getting worse. My limb prosthetic if i ever lose a limb. I genuinely cannot live without them because they are my pride and joy, my beauty, my love my everything. I can't relaly say just how much they matter to me, From all the things, i always feel like it isnt enough. If only i have enough money to spend it on anything, anyone, i will hire, and purchase every single merch i can find. doesn't matter if it is from antartica or whatever far away region it is, i will go there or even beg for them to send them to me and pay them twice the prize of the parsel itself. If only i can live and experience everything just like theirs, i will be crying on all fours, i will be truly content with what i have because if i ever were to meet someone that reminds me so much of chongyun, then genuinely i will aBe so FUCKING HAPPY. I wouldn't mind and it wouldn't even matter if i were to get kicked out of the house because i feel like a crazy fanboy fanning themselves over xingyun fanarts and merch deals. Like okay, if anything, i will be sobbing and wailing if i get to live an hour without xingyun being mentioned.. Genuinely they hold so many things to me, they give me so much hope in life that i never knew i once had— they made me realize life is truly special and can be interesting in different ways. I love them so much.. Aahhh... They really do hold dear to me.. Just seeing their fanarts in Daily xingyun in the xingyun server gets me crying each time because i miss them so bad. i want new stuff that has them in it, not only that i want them to be mentioned every single time in genshin man i love them so goddang much i will die happy if i get a whole xingyun content given to me by official genshin.
       - Chongyun is so pretty I can't even imagine how life is without him. He's the epitome of pure innocence and i want to keep it forever in my arms. Even though i wanna break that little ice cold barrier he made to protect himself, I'd willingly wait until i get to melt that and join him in his ice cold world. I love him so much to the point it makes my heart hurt the more i yearn for him, the more i listen to his voice and the more i see my baby boy. I never really thought life coud be so meaningful when i found him, hes so adorable, so cute, innocent.. and did i mention adorable? God.. to the heavens above, i long yearn for my chongyun, someone that would always be my side as my very own companion, the one where i deemed to hold to in my darkest of days.. I took my time and effort trying to name just how many things i see chongyun as, and i wanna write it in a poem!! wvjdjwdjs
-
-Beneath the boughs where pale Qingxin flowers bloom,
-I find a quiet that no book can hold.
-You chase away the shadows and the gloom,
-A heart of steadfast warmth, though born of cold.
-They see a blade of frost, serene and stern,
-A master of the exorcist’s strict art.
-Yet I have seen the gentle embers burn
-Behind the calm composure of your heart.
-I spin my tales to watch your defenses fall,
-To catch the sudden flush upon your cheek.
-Of all the chivalry I love to call
-My own, it is your truth I truly seek.
-Let other heroes chase a fleeting fame
-In distant lands beneath a restless sky;
-My greatest verse is spoken in your name,
-Where rushing water meets the glacier’s sigh
-
+<div>
+<div>Beneath the boughs where pale Qingxin flowers bloom,
+<div>I find a quiet that no book can hold.
+<div>You chase away the shadows and the gloom,
+<div>A heart of steadfast warmth, though born of cold.
+<div>They see a blade of frost, serene and stern,
+<div>A master of the exorcist’s strict art.
+<div>Yet I have seen the gentle embers burn
+<div>Behind the calm composure of your heart.
+<div>I spin my tales to watch your defenses fall,
+<div>To catch the sudden flush upon your cheek.
+<div>Of all the chivalry I love to call
+<div>My own, it is your truth I truly seek.
+<div>Let other heroes chase a fleeting fame
+<div>In distant lands beneath a restless sky;
+<div>My greatest verse is spoken in your name,
+<div>Where rushing water meets the glacier’s sigh
+<div> 
+  <div> Honestly it isnt that pretty, but iawdhkajdhkawd i love them ok...</div>
  <div>  I suck at sharing my opinions... Just know if you ever see me, please say hi, tell me im awesome and gift me xingyun hehe..? sign my ata or straw ilysm!
+   <div> <p align="center"> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/01a1ff50-d4fc-4384-9ab9-d2efb7596b3c" /><div>
       </p>
     </td>
     <!-- Left Column: Your multiple pictures -->
