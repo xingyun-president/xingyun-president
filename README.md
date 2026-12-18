@@ -102,7 +102,7 @@ HAPPY BIRTHDAY XINGQIUU!! oh my god youre so pretty i cant even lie.. like omfg 
 
 <div>
  https://shipping.fandom.com/wiki/Xingyun/Gallery 
-$\color{#4c4c4c}{\text{check this for xingyun gallery}}$
+<div> $\color{#4c4c4c}{\text}{check this for xingyun gallery}}$
 </div>
 </div>
 
