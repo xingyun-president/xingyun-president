@@ -91,7 +91,7 @@ HAPPY BIRTHDAY XINGQIUU!! oh my god youre so pretty i cant even lie.. like omfg 
 <img width="50" height="50" alt="Xingqiu_Birthday_2025" src="https://github.com/user-attachments/assets/1647b864-3536-426f-bef0-9655e5118a31" /> 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/e8eede1f-376e-4794-a45b-a51458add6ea" />
 <div>
-<img width="50" height="57" alt="Chongyun_Birthday_2020" src="https://github.com/user-attachments/assets/b59d7967-7428-41ec-a3f8-ef8c2c8d8f1b" />
+<img width="50" height="50" alt="Chongyun_Birthday_2020" src="https://github.com/user-attachments/assets/b59d7967-7428-41ec-a3f8-ef8c2c8d8f1b" />
 <img width="50" height="50" alt="Chongyun_Birthday_2021" src="https://github.com/user-attachments/assets/ac15fce1-74d1-4f74-89ae-eb0d8b44f072" />
 <img width="50" height="50" alt="Chongyun_Birthday_2022" src="https://github.com/user-attachments/assets/4045531b-be3b-4284-8e53-97522af56d6f" />
 <img width="50" height="50" alt="Chongyun_Birthday_2023" src="https://github.com/user-attachments/assets/4ec6f9a7-5965-4316-bd92-8d19acd16002" />
