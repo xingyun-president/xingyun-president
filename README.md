@@ -83,25 +83,25 @@ HAPPY BIRTHDAY XINGQIUU!! oh my god youre so pretty i cant even lie.. like omfg 
 </div>                         
   OFFICIAL ARTS!!
   <div>
-   <img width="200" height="200" alt="Xingqiu_Birthday_2020" src="https://github.com/user-attachments/assets/bcee2847-3d5b-4cad-be6b-5572d1180a1b" />
-<img width="200" height="200" alt="Xingqiu_Birthday_2021" src="https://github.com/user-attachments/assets/9f08551f-9124-4619-ad21-6acf8c2f7b4b" />
-<img width="200" height="200" alt="Xingqiu_Birthday_2022" src="https://github.com/user-attachments/assets/fe793c1f-3ba6-4e6d-9a76-9347e49b4f42" />
-<img width="200" height="200" alt="Xingqiu_Birthday_2023" src="https://github.com/user-attachments/assets/b6c6a8a6-7460-4216-96aa-f4559dcd1ad7" />
-<img width="200" height="200" alt="Xingqiu_Birthday_2024" src="https://github.com/user-attachments/assets/880e4a30-1497-4dfd-951c-7b461ce1ba86" />
-<img width="200" height="200" alt="Xingqiu_Birthday_2025" src="https://github.com/user-attachments/assets/1647b864-3536-426f-bef0-9655e5118a31" /> 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/e8eede1f-376e-4794-a45b-a51458add6ea" />
+   <img width="50" height="50" alt="Xingqiu_Birthday_2020" src="https://github.com/user-attachments/assets/bcee2847-3d5b-4cad-be6b-5572d1180a1b" />
+<img width="50" height="50" alt="Xingqiu_Birthday_2021" src="https://github.com/user-attachments/assets/9f08551f-9124-4619-ad21-6acf8c2f7b4b" />
+<img width="50" height="50" alt="Xingqiu_Birthday_2022" src="https://github.com/user-attachments/assets/fe793c1f-3ba6-4e6d-9a76-9347e49b4f42" />
+<img width="50" height="50" alt="Xingqiu_Birthday_2023" src="https://github.com/user-attachments/assets/b6c6a8a6-7460-4216-96aa-f4559dcd1ad7" />
+<img width="50" height="50" alt="Xingqiu_Birthday_2024" src="https://github.com/user-attachments/assets/880e4a30-1497-4dfd-951c-7b461ce1ba86" />
+<img width="50" height="50" alt="Xingqiu_Birthday_2025" src="https://github.com/user-attachments/assets/1647b864-3536-426f-bef0-9655e5118a31" /> 
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/e8eede1f-376e-4794-a45b-a51458add6ea" />
 <div>
-<img width="200" height="167" alt="Chongyun_Birthday_2020" src="https://github.com/user-attachments/assets/b59d7967-7428-41ec-a3f8-ef8c2c8d8f1b" />
-<img width="200" height="200" alt="Chongyun_Birthday_2021" src="https://github.com/user-attachments/assets/ac15fce1-74d1-4f74-89ae-eb0d8b44f072" />
-<img width="200" height="200" alt="Chongyun_Birthday_2022" src="https://github.com/user-attachments/assets/4045531b-be3b-4284-8e53-97522af56d6f" />
-<img width="200" height="200" alt="Chongyun_Birthday_2023" src="https://github.com/user-attachments/assets/4ec6f9a7-5965-4316-bd92-8d19acd16002" />
-<img width="200" height="200" alt="Chongyun_Birthday_2024" src="https://github.com/user-attachments/assets/b3a4a6a7-bd6a-4a17-9feb-5cca742a1b8f" />
-<img width="200" height="200" alt="Chongyun_Birthday_2025" src="https://github.com/user-attachments/assets/8eec32c9-2335-492b-9224-435d5b24308d" />
-  <img width="200" height="200" alt="Chongyun_Birthday_2026" src="https://github.com/user-attachments/assets/454f95ab-1731-41b2-8163-c43f2e63a4c1" />
+<img width="50" height="57" alt="Chongyun_Birthday_2020" src="https://github.com/user-attachments/assets/b59d7967-7428-41ec-a3f8-ef8c2c8d8f1b" />
+<img width="50" height="50" alt="Chongyun_Birthday_2021" src="https://github.com/user-attachments/assets/ac15fce1-74d1-4f74-89ae-eb0d8b44f072" />
+<img width="50" height="50" alt="Chongyun_Birthday_2022" src="https://github.com/user-attachments/assets/4045531b-be3b-4284-8e53-97522af56d6f" />
+<img width="50" height="50" alt="Chongyun_Birthday_2023" src="https://github.com/user-attachments/assets/4ec6f9a7-5965-4316-bd92-8d19acd16002" />
+<img width="50" height="50" alt="Chongyun_Birthday_2024" src="https://github.com/user-attachments/assets/b3a4a6a7-bd6a-4a17-9feb-5cca742a1b8f" />
+<img width="50" height="50" alt="Chongyun_Birthday_2025" src="https://github.com/user-attachments/assets/8eec32c9-2335-492b-9224-435d5b24308d" />
+  <img width="50" height="50" alt="Chongyun_Birthday_2026" src="https://github.com/user-attachments/assets/454f95ab-1731-41b2-8163-c43f2e63a4c1" />
  
 
 <div>
- https://shipping.fandom.com/wiki/Xingyun/Gallery (check this for xingyun gallery)
+ https://shipping.fandom.com/wiki/Xingyun/Gallery $\color{#4c4c4c}{\text{(check this for xingyun gallery)}}$
 </div>
 </div>
 
