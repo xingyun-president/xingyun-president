@@ -107,7 +107,7 @@ HAPPY BIRTHDAY XINGQIUU!! oh my god youre so pretty i cant even lie.. like omfg 
 </div>
 
   <div></div>
-Want to be crowned or complimented? just be a chongyun or xingqiu skin, and ill fall down on my knees
+Want to be $\color{#b8a223}{\text{Crowned}}$  or $\color{#b8a223}{\text{Complimented?}}$ just be a chongyun or xingqiu skin, and ill fall down on my knees
 <div> <th>
 <details><summary> $\color{#3e637d}{\text{Xingqiu }}$  $\color{#b6e0fc}{\text{Headcanons}}$ </summary>  
 
